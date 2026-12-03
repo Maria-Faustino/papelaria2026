@@ -28,13 +28,13 @@ class PersistenciaJpaTest {
 
     @Test
     @Transactional
-    void devePersistirERelerCategoriaEProduto() {
-        Categoria categoria = new Categoria("Escolar");
+    void devePersistirERelerGrupoEProduto() {
+        Categoria categoria = new Categoria("Periféricos");
         Produto produto = new Produto(
                 "7891000000019",
-                "Caderno universitário 10 matérias",
+                "Mouse sem fio",
                 new BigDecimal("10.000"),
-                new BigDecimal("18.90"),
+                new BigDecimal("89.90"),
                 LocalDate.of(2026, 3, 10));
 
         categoria.adicionarProduto(produto);
@@ -49,8 +49,8 @@ class PersistenciaJpaTest {
         Produto produtoRecuperado = entityManager.find(Produto.class, produtoId);
 
         assertNotNull(produtoRecuperado);
-        assertEquals("Caderno universitário 10 matérias", produtoRecuperado.getDescricao());
-        assertEquals("Escolar", produtoRecuperado.getCategoria().getNome());
+        assertEquals("Mouse sem fio", produtoRecuperado.getDescricao());
+        assertEquals("Periféricos", produtoRecuperado.getCategoria().getNome());
         assertEquals(Status.ATIVO, produtoRecuperado.getStatus());
     }
 
@@ -60,13 +60,23 @@ class PersistenciaJpaTest {
                 "SELECT COUNT(*) FROM databasechangelog",
                 Integer.class);
 
-        assertEquals(17, quantidade);
+        assertEquals(39, quantidade);
+    }
+
+    @Test
+    @Transactional
+    void bancoDeveImpedirNomeDeGrupoDuplicadoIgnorandoMaiusculas() {
+        inserirGrupoDiretamente("Papelaria");
+
+        assertThrows(
+                DataIntegrityViolationException.class,
+                () -> inserirGrupoDiretamente("PAPELARIA"));
     }
 
     @Test
     @Transactional
     void bancoDeveImpedirCodigoDeBarrasDuplicado() {
-        Long categoriaId = inserirCategoriaDiretamente("Categoria para unicidade");
+        Long categoriaId = inserirGrupoDiretamente("Grupo para unicidade");
 
         inserirProdutoDiretamente(categoriaId, "CODIGO-REPETIDO", "Primeiro produto", "1.000", "10.00");
 
@@ -83,7 +93,7 @@ class PersistenciaJpaTest {
     @Test
     @Transactional
     void bancoDeveImpedirSaldoNegativo() {
-        Long categoriaId = inserirCategoriaDiretamente("Categoria para saldo");
+        Long categoriaId = inserirGrupoDiretamente("Grupo para saldo");
 
         assertThrows(
                 DataIntegrityViolationException.class,
@@ -95,7 +105,7 @@ class PersistenciaJpaTest {
                         "10.00"));
     }
 
-    private Long inserirCategoriaDiretamente(String nome) {
+    private Long inserirGrupoDiretamente(String nome) {
         return jdbcTemplate.queryForObject(
                 """
                 INSERT INTO categoria (nome, status)

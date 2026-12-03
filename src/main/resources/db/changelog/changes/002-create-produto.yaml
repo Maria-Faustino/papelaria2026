@@ -1,8 +1,8 @@
 databaseChangeLog:
   - changeSet:
       id: 002-01-create-produto
-      author: maria-papelaria
-      comment: Cria a tabela principal de produtos da papelaria.
+      author: curso-spring-2026
+      comment: Cria a tabela principal de produtos.
       changes:
         - createTable:
             tableName: produto
@@ -27,12 +27,12 @@ databaseChangeLog:
                     nullable: false
               - column:
                   name: saldo_estoque
-                  type: NUMERIC(18, 3)
+                  type: NUMERIC(18,3)
                   constraints:
                     nullable: false
               - column:
                   name: valor_unitario
-                  type: NUMERIC(18, 2)
+                  type: NUMERIC(18,2)
                   constraints:
                     nullable: false
               - column:
@@ -56,7 +56,7 @@ databaseChangeLog:
 
   - changeSet:
       id: 002-02-unique-codigo-barras
-      author: maria-papelaria
+      author: curso-spring-2026
       comment: Garante a unicidade global do código de barras.
       changes:
         - addUniqueConstraint:
@@ -70,8 +70,8 @@ databaseChangeLog:
 
   - changeSet:
       id: 002-03-foreign-key-categoria
-      author: maria-papelaria
-      comment: Liga cada produto à sua categoria.
+      author: curso-spring-2026
+      comment: Liga cada produto ao seu grupo.
       changes:
         - addForeignKeyConstraint:
             baseTableName: produto
@@ -87,7 +87,7 @@ databaseChangeLog:
 
   - changeSet:
       id: 002-04-check-saldo-estoque
-      author: maria-papelaria
+      author: curso-spring-2026
       comment: Impede saldo negativo inclusive fora da aplicação Java.
       changes:
         - sql:
@@ -103,7 +103,7 @@ databaseChangeLog:
 
   - changeSet:
       id: 002-05-check-valor-unitario
-      author: maria-papelaria
+      author: curso-spring-2026
       comment: Impede valor unitário negativo inclusive fora da aplicação Java.
       changes:
         - sql:
@@ -119,7 +119,7 @@ databaseChangeLog:
 
   - changeSet:
       id: 002-06-check-status-produto
-      author: maria-papelaria
+      author: curso-spring-2026
       comment: Restringe o status aos valores definidos no enum Java.
       changes:
         - sql:

@@ -10,11 +10,11 @@ class FornecedorTest {
     @Test
     void deveCriarFornecedorAtivo() {
         Fornecedor fornecedor = new Fornecedor(
-                "Tilibra Papelaria Ltda",
-                "12345678000190");
+                "Distribuidora Acadêmica",
+                "12345678000195");
 
-        assertEquals("Tilibra Papelaria Ltda", fornecedor.getRazaoSocial());
-        assertEquals("12345678000190", fornecedor.getCnpj());
+        assertEquals("Distribuidora Acadêmica", fornecedor.getRazaoSocial());
+        assertEquals("12345678000195", fornecedor.getCnpj());
         assertEquals(Status.ATIVO, fornecedor.getStatus());
     }
 
@@ -29,12 +29,12 @@ class FornecedorTest {
     void deveRejeitarRazaoSocialVazia() {
         assertThrows(
                 IllegalArgumentException.class,
-                () -> new Fornecedor(" ", "12345678000190"));
+                () -> new Fornecedor(" ", "12345678000195"));
     }
 
     @Test
     void deveInativarFornecedor() {
-        Fornecedor fornecedor = new Fornecedor("Fornecedor", "12345678000190");
+        Fornecedor fornecedor = new Fornecedor("Fornecedor", "12345678000195");
 
         fornecedor.inativar();
 

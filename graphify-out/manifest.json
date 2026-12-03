@@ -1,0 +1,962 @@
+{
+  "docker/postgres/init.sql": {
+    "mtime": 1796326048.855097,
+    "seen": 1796326069.763197,
+    "ast_hash": "3b7e1d4e1a8c21de9f965fb4e927ab08",
+    "semantic_hash": ""
+  },
+  "mvnw": {
+    "mtime": 1796326048.855097,
+    "seen": 1796326069.763205,
+    "ast_hash": "ab50dd89da7da2346b28003352eeeeeb",
+    "semantic_hash": ""
+  },
+  "pom.xml": {
+    "mtime": 1796326085.6903164,
+    "seen": 1796326563.5886815,
+    "ast_hash": "42cb562d63e00b7e422b1e4ec79b5c5a",
+    "semantic_hash": ""
+  },
+  "postman/Papelaria.postman_collection.json": {
+    "mtime": 1796326085.6923165,
+    "seen": 1796326563.5886884,
+    "ast_hash": "b1e7bcc45d6840b545f182169d7d6e23",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/PapelariaApplication.java": {
+    "mtime": 1796326139.5186403,
+    "seen": 1796326563.5886953,
+    "ast_hash": "def7b0aa3a1c870c6cfafc39642a2449",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/HealthController.java": {
+    "mtime": 1796326139.5346406,
+    "seen": 1796326563.588702,
+    "ast_hash": "ed3f95bd30077dd36ff6613a3ccff459",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/CategoriaController.java": {
+    "mtime": 1796326143.6436653,
+    "seen": 1796326563.5887225,
+    "ast_hash": "3cc10354a42f458ee84c29c8d3da302b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/FornecedorController.java": {
+    "mtime": 1796326139.5356405,
+    "seen": 1796326563.5887482,
+    "ast_hash": "ef138f130b71f79903074ae15b07ff9b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/ProdutoController.java": {
+    "mtime": 1796326139.5356405,
+    "seen": 1796326563.5887616,
+    "ast_hash": "09a549c5911e8501697cf621750946de",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/CategoriaRequest.java": {
+    "mtime": 1796326139.5456405,
+    "seen": 1796326563.5887878,
+    "ast_hash": "f31e5285c7ab8c5b70395cdff7bb58cd",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/CategoriaResponse.java": {
+    "mtime": 1796326139.5476406,
+    "seen": 1796326563.588794,
+    "ast_hash": "cbb422361fb68ca0f33f83f60bdb082e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/FornecedorRequest.java": {
+    "mtime": 1796326139.5496407,
+    "seen": 1796326563.5888581,
+    "ast_hash": "005171b34487448688495c91567358ce",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/FornecedorResponse.java": {
+    "mtime": 1796326139.5486405,
+    "seen": 1796326563.5888648,
+    "ast_hash": "fdf9941aa3f45e0b3c60da9b3f3cd35e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ProdutoRequest.java": {
+    "mtime": 1796326139.5456405,
+    "seen": 1796326563.5889285,
+    "ast_hash": "ad563641e034526de35637dbc9f6dafe",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ProdutoResponse.java": {
+    "mtime": 1796326139.5396404,
+    "seen": 1796326563.5889354,
+    "ast_hash": "0ff78b764f75dfd03f232bf1161f89aa",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/exception/ApiError.java": {
+    "mtime": 1796326139.5346406,
+    "seen": 1796326563.5889862,
+    "ast_hash": "8a7654326fe75809d55f9af7aadf5adc",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/exception/ApiExceptionHandler.java": {
+    "mtime": 1796326139.5346406,
+    "seen": 1796326563.5889926,
+    "ast_hash": "d07e810561ee3f8594563c28315ced8b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/CategoriaMapper.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.5889993,
+    "ast_hash": "0f1e5da43c56078e715c6c4296ef7ff4",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/FornecedorMapper.java": {
+    "mtime": 1796326139.5516405,
+    "seen": 1796326563.5890253,
+    "ast_hash": "3fc12cc5a4744609866d0cd861c452b1",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/ProdutoMapper.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.5890436,
+    "ast_hash": "0746a84b6143c2125238e22921fae47f",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/CategoriaService.java": {
+    "mtime": 1796326139.607641,
+    "seen": 1796326563.589101,
+    "ast_hash": "03d08ef50cb4cce43ff9d36d71de4957",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/FornecedorService.java": {
+    "mtime": 1796326139.5246403,
+    "seen": 1796326563.5891333,
+    "ast_hash": "f9a576998be036f8a077019a02d08a7c",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/ProdutoService.java": {
+    "mtime": 1796326143.6436653,
+    "seen": 1796326563.5891464,
+    "ast_hash": "4da4f6480b6efeb13d7d3145233b3963",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/RecursoDuplicadoException.java": {
+    "mtime": 1796326139.5256405,
+    "seen": 1796326563.5891595,
+    "ast_hash": "08eba75b347e2c0153747ad4a47f7daf",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/RecursoNaoEncontradoException.java": {
+    "mtime": 1796326139.5216403,
+    "seen": 1796326563.5891728,
+    "ast_hash": "f41df2f00271ce2d6fe14c037e70ac0c",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Categoria.java": {
+    "mtime": 1796326139.5316405,
+    "seen": 1796326563.5892684,
+    "ast_hash": "ce861a6336e0285b1e0afa6d25e4d0e4",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Fornecedor.java": {
+    "mtime": 1796326139.5316405,
+    "seen": 1796326563.5893068,
+    "ast_hash": "4d69f84d5a51f10dd9daa58d9f5acc46",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Produto.java": {
+    "mtime": 1796326139.5326405,
+    "seen": 1796326563.5893455,
+    "ast_hash": "d7befa7cefb4c064f8a28fa0d8e9dc2e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Status.java": {
+    "mtime": 1796326139.5316405,
+    "seen": 1796326563.5893655,
+    "ast_hash": "94ed1b12d8a2461980b398bf84bd8c74",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/CategoriaRepository.java": {
+    "mtime": 1796326139.5296404,
+    "seen": 1796326563.5894003,
+    "ast_hash": "02f1995e26b94fb60b0b2f3f018a8d6b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/FornecedorRepository.java": {
+    "mtime": 1796326139.5286405,
+    "seen": 1796326563.5894334,
+    "ast_hash": "d7515e205b97d140e11e308304a1c59f",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/ProdutoRepository.java": {
+    "mtime": 1796326143.6436653,
+    "seen": 1796326563.5894465,
+    "ast_hash": "154987db126a51645d1825b67e677fff",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/PapelariaApplicationTests.java": {
+    "mtime": 1796326139.5516405,
+    "seen": 1796326563.5894694,
+    "ast_hash": "c61c6b97f51f7e57e8bb2c6d20beefad",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/ProdutoApiTest.java": {
+    "mtime": 1796326202.5540242,
+    "seen": 1796326563.5894845,
+    "ast_hash": "09c9f2699977dc883596c5402c243c2c",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/application/ProdutoServiceTest.java": {
+    "mtime": 1796326202.4500237,
+    "seen": 1796326563.5894952,
+    "ast_hash": "266f2b0e92cfa5077a02cbbc7c181969",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/CategoriaTest.java": {
+    "mtime": 1796326206.76105,
+    "seen": 1796326563.589503,
+    "ast_hash": "a4ed70bcf36b0c9f873daf2392c16677",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/FornecedorTest.java": {
+    "mtime": 1796326139.5556407,
+    "seen": 1796326563.5895236,
+    "ast_hash": "18c9ea293d52c692e7fe403c0bd868c3",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/PersistenciaJpaTest.java": {
+    "mtime": 1796326202.486024,
+    "seen": 1796326563.589526,
+    "ast_hash": "a985b7408cebe0ec1e36d076c5bfd64d",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/ProdutoTest.java": {
+    "mtime": 1796326202.4760237,
+    "seen": 1796326563.589531,
+    "ast_hash": "72eb2c7dc0273daf668c389ca4073972",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796326466.2476714,
+    "seen": 1796326563.589541,
+    "ast_hash": "9cb550b8d0b1c7a6c4550717bfca569e",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1796326145.6796777,
+    "seen": 1796326563.5895433,
+    "ast_hash": "df6829ee19287dec728dc3d827946b4d",
+    "semantic_hash": ""
+  },
+  "docs/pgadmin.md": {
+    "mtime": 1796326556.5242472,
+    "seen": 1796326563.5895457,
+    "ast_hash": "e30a7f942a3ea86a1dcfc5893ba1a197",
+    "semantic_hash": ""
+  },
+  "docs/tema-do-projeto.md": {
+    "mtime": 1796326048.855097,
+    "seen": 1796326069.7634943,
+    "ast_hash": "bfc35f5daf4c113ce73acc19cde80cd8",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/001-create-categoria.yaml": {
+    "mtime": 1796326085.6763165,
+    "seen": 1796326563.5895517,
+    "ast_hash": "e672aa19d948634eca41f79d4ea2303f",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/002-create-produto.yaml": {
+    "mtime": 1796326085.6773164,
+    "seen": 1796326563.5895545,
+    "ast_hash": "434a6cd1449aaa36c1c65ae83776c6c6",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/003-fornecedor-e-estoque-minimo.yaml": {
+    "mtime": 1796326085.6783164,
+    "seen": 1796326563.589557,
+    "ast_hash": "cc54122e674cccff83a4b991d6537850",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/db.changelog-master.yaml": {
+    "mtime": 1796326085.6763165,
+    "seen": 1796326563.5895696,
+    "ast_hash": "7fe885e0b9a2a87029131567e3f7b646",
+    "semantic_hash": ""
+  },
+  "src/test/resources/db/changelog/db.changelog-aula-04.yaml": {
+    "mtime": 1796326085.6893165,
+    "seen": 1796326563.5895722,
+    "ast_hash": "75dfca8bcfae9fcf41f03487cb1a66ee",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/AuditoriaSegurancaController.java": {
+    "mtime": 1796326139.5386405,
+    "seen": 1796326563.5887089,
+    "ast_hash": "aaa5a823b5732eb92343f07de310f435",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/AutenticacaoController.java": {
+    "mtime": 1796326139.5346406,
+    "seen": 1796326563.5887156,
+    "ast_hash": "503086f76a2b1ab1b77074c4a6d14383",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/ClienteController.java": {
+    "mtime": 1796326139.5366404,
+    "seen": 1796326563.588729,
+    "ast_hash": "2f45f91e4adcf044b53777204654887b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/ColaboradorController.java": {
+    "mtime": 1796326139.5386405,
+    "seen": 1796326563.5887353,
+    "ast_hash": "aa5733742b36cc6f0b6465b4af108ecf",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/ContaAcessoController.java": {
+    "mtime": 1796326139.5386405,
+    "seen": 1796326563.5887415,
+    "ast_hash": "910c52b977fc2ad9c1fd49307b1b897c",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/PessoaController.java": {
+    "mtime": 1796326139.5356405,
+    "seen": 1796326563.588755,
+    "ast_hash": "39cbff0bc984f03b134f17fc686800db",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/controller/VendaController.java": {
+    "mtime": 1796326139.5356405,
+    "seen": 1796326563.588768,
+    "ast_hash": "59784d108069124a317baedcf78c95b8",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/AlterarSenhaContaRequest.java": {
+    "mtime": 1796326139.5486405,
+    "seen": 1796326563.5887744,
+    "ast_hash": "cfe468d9231f2ab90b1de4c126718aee",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/CategoriaAtualizacaoRequest.java": {
+    "mtime": 1796326139.5426404,
+    "seen": 1796326563.5887809,
+    "ast_hash": "457cfea05dff0cdb007718f2b3ae25c7",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ClienteAtualizacaoRequest.java": {
+    "mtime": 1796326139.5456405,
+    "seen": 1796326563.5888004,
+    "ast_hash": "6d99cb3bf1eb085ccce5a46fa17c3238",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ClienteRequest.java": {
+    "mtime": 1796326139.5476406,
+    "seen": 1796326563.5888069,
+    "ast_hash": "82616bb761853b3ff97c88f6d7949dd3",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ClienteResponse.java": {
+    "mtime": 1796326139.5446405,
+    "seen": 1796326563.5888133,
+    "ast_hash": "07c2f813a8396a16e343c12a6abdeb59",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ColaboradorAtualizacaoRequest.java": {
+    "mtime": 1796326139.5436406,
+    "seen": 1796326563.5888197,
+    "ast_hash": "c4e3811fc949e8114f1760ca3fcd0da4",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ColaboradorRequest.java": {
+    "mtime": 1796326139.5466406,
+    "seen": 1796326563.588826,
+    "ast_hash": "7625194991508cd6fc0c1b45ea2f30e1",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ColaboradorResponse.java": {
+    "mtime": 1796326139.5466406,
+    "seen": 1796326563.5888321,
+    "ast_hash": "bbfe126cedbf00fa33b9439724e998c1",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ContaAcessoRequest.java": {
+    "mtime": 1796326139.5416405,
+    "seen": 1796326563.5888383,
+    "ast_hash": "c7e4531d5b35ad627d01039af28aff95",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ContaAcessoResponse.java": {
+    "mtime": 1796326139.5406406,
+    "seen": 1796326563.5888448,
+    "ast_hash": "7fdb5c346dc4f84ea7769bf9df823a86",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/EventoSegurancaResponse.java": {
+    "mtime": 1796326139.5476406,
+    "seen": 1796326563.5888512,
+    "ast_hash": "09c211706547b4d200c406ae8d324fa5",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ItemVendaRequest.java": {
+    "mtime": 1796326139.5476406,
+    "seen": 1796326563.588871,
+    "ast_hash": "ef929bbeb44688a62f6c4bb28e616f79",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ItemVendaResponse.java": {
+    "mtime": 1796326139.5416405,
+    "seen": 1796326563.5888772,
+    "ast_hash": "e7eb4f8d322a4466c16a533b17d5e271",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/LoginRequest.java": {
+    "mtime": 1796326139.5416405,
+    "seen": 1796326563.5888836,
+    "ast_hash": "a5b7c10cc6c3a5b0c1a7eacecc3cd428",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/MovimentacaoEstoqueRequest.java": {
+    "mtime": 1796326139.5446405,
+    "seen": 1796326563.58889,
+    "ast_hash": "e78eca71722acd008300ac964983f0d8",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/PaginaResponse.java": {
+    "mtime": 1796326139.5436406,
+    "seen": 1796326563.5888965,
+    "ast_hash": "b02abe3df87b914b7aeb6634e1eb55c3",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/PerfisContaAcessoRequest.java": {
+    "mtime": 1796326139.5396404,
+    "seen": 1796326563.588903,
+    "ast_hash": "49d1c11fca8c4a2c8718bc4ed3a0e183",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/PessoaRequest.java": {
+    "mtime": 1796326139.5436406,
+    "seen": 1796326563.5889091,
+    "ast_hash": "7c6e2bfb62d2554731dbcbb1f2afd0f9",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/PessoaResponse.java": {
+    "mtime": 1796326139.5416405,
+    "seen": 1796326563.5889153,
+    "ast_hash": "a97d2ba866d25ceac79fe2306845200c",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/ProdutoAtualizacaoRequest.java": {
+    "mtime": 1796326139.5476406,
+    "seen": 1796326563.5889218,
+    "ast_hash": "ec5c7462f0077e0a1ffe648788559770",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/RefreshTokenRequest.java": {
+    "mtime": 1796326139.5446405,
+    "seen": 1796326563.5889418,
+    "ast_hash": "5e8eb0bdf5144ee23843cc9f4a645099",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/StatusContaAcessoRequest.java": {
+    "mtime": 1796326139.5456405,
+    "seen": 1796326563.5889482,
+    "ast_hash": "fc0673775184a8a6e8ea8da24c0cf6dd",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/StatusRequest.java": {
+    "mtime": 1796326139.5436406,
+    "seen": 1796326563.5889544,
+    "ast_hash": "7aed2ab785c10e9ae8ccf42cd6650904",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/TokenResponse.java": {
+    "mtime": 1796326139.5446405,
+    "seen": 1796326563.588961,
+    "ast_hash": "0965e8fd5d62a1f9195e5a0c2956719d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/VendaRequest.java": {
+    "mtime": 1796326139.5426404,
+    "seen": 1796326563.5889668,
+    "ast_hash": "47b8dd9e20066e04500ca3ad25cdcbc3",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/VendaResponse.java": {
+    "mtime": 1796326139.5496407,
+    "seen": 1796326563.588973,
+    "ast_hash": "251e430ab090870ffd3d2501fed48d7d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/dto/VendaResumoResponse.java": {
+    "mtime": 1796326139.5406406,
+    "seen": 1796326563.5889795,
+    "ast_hash": "9cb073a3dfe9873edd9a98eb134acc15",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/ClienteMapper.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.5890055,
+    "ast_hash": "9a5b2c1f5539d957bc593a1219e1758f",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/ColaboradorMapper.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.589012,
+    "ast_hash": "4c3dba56a114ecb76cbdf7a228bc3da1",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/ContaAcessoMapper.java": {
+    "mtime": 1796326139.5516405,
+    "seen": 1796326563.5890183,
+    "ast_hash": "419c5d988eaa7fa023bb7319db5f466d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/PessoaMapper.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.5890315,
+    "ast_hash": "7040124be7f7c9fa1a3da909154f0d95",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/mapper/VendaMapper.java": {
+    "mtime": 1796326139.5516405,
+    "seen": 1796326563.58905,
+    "ast_hash": "fc50a801d4651078f42fbcdaf4250a5b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/validation/CnpjValidator.java": {
+    "mtime": 1796326139.5496407,
+    "seen": 1796326563.5890565,
+    "ast_hash": "4ee0f87d8f4b6b3215a3ce4fb0093077",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/validation/CnpjValido.java": {
+    "mtime": 1796326139.5496407,
+    "seen": 1796326563.5890627,
+    "ast_hash": "5b52a30a39fb420bcd6ff4f52784abf2",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/validation/CpfValidator.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.5890691,
+    "ast_hash": "336adc8d18bffb748067bcdbe18d8eac",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/api/validation/CpfValido.java": {
+    "mtime": 1796326139.5506406,
+    "seen": 1796326563.589075,
+    "ast_hash": "df03ed8ac82d485bb74767968b9fec35",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/AdministradorInicialService.java": {
+    "mtime": 1796326139.5236404,
+    "seen": 1796326563.5890815,
+    "ast_hash": "2de191a42f9c76fd2555d003b6b6ad9b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/AuditoriaSegurancaService.java": {
+    "mtime": 1796326139.5236404,
+    "seen": 1796326563.589088,
+    "ast_hash": "09e589a0cc046c65c93c298be5d90e9f",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/AutenticacaoService.java": {
+    "mtime": 1796326139.5246403,
+    "seen": 1796326563.5890944,
+    "ast_hash": "a0befd6537a49d1f1731683843db5c03",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/ClienteService.java": {
+    "mtime": 1796326139.5256405,
+    "seen": 1796326563.5891075,
+    "ast_hash": "b57512bf40771561d2b0a24b6aa84474",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/ColaboradorService.java": {
+    "mtime": 1796326139.5236404,
+    "seen": 1796326563.589114,
+    "ast_hash": "2db3a6bfe0c8a6de308c6dc0e625e18d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/ContaAcessoService.java": {
+    "mtime": 1796326139.5226405,
+    "seen": 1796326563.58912,
+    "ast_hash": "0438de496ece699c272c6e9bcd025d11",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/CredenciaisInvalidasException.java": {
+    "mtime": 1796326139.5266404,
+    "seen": 1796326563.5891263,
+    "ast_hash": "b0b3fc7b75a35a94a3ea6f5667a04bea",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/PessoaService.java": {
+    "mtime": 1796326139.5226405,
+    "seen": 1796326563.5891397,
+    "ast_hash": "45b6f85cd7d9a8b94953c6acbcefb540",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/ProtecaoAutenticacaoService.java": {
+    "mtime": 1796326139.5246403,
+    "seen": 1796326563.5891526,
+    "ast_hash": "c13c47b04a04d630a88d7d605be46598",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/RecursoEmUsoException.java": {
+    "mtime": 1796326139.5256405,
+    "seen": 1796326563.589166,
+    "ast_hash": "6ae76bad7f504a057bd287eceaa14b6e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/RefreshTokenInvalidoException.java": {
+    "mtime": 1796326139.5246403,
+    "seen": 1796326563.5891788,
+    "ast_hash": "f032ac6b6a1ec7a230ab3e3ec7e4cd04",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/SessaoAutenticacaoService.java": {
+    "mtime": 1796326139.5226405,
+    "seen": 1796326563.5891855,
+    "ast_hash": "338b56beafce2905e455baf89e7fbdfe",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/TokenAcesso.java": {
+    "mtime": 1796326139.5206404,
+    "seen": 1796326563.5891917,
+    "ast_hash": "64ddf860a74dff5e4240bdcd0fce8168",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/TokenService.java": {
+    "mtime": 1796326139.5266404,
+    "seen": 1796326563.589198,
+    "ast_hash": "756a0c6ab67b017f1fe97614fa331e8c",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/TokensAutenticacao.java": {
+    "mtime": 1796326139.5206404,
+    "seen": 1796326563.5892043,
+    "ast_hash": "6173af8d3b77d710128a186744ea85d4",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/application/VendaService.java": {
+    "mtime": 1796326139.5256405,
+    "seen": 1796326563.5892105,
+    "ast_hash": "10af7b0f4b5c006a626c678cb22eb0da",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/AdministradorInicialProperties.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.589217,
+    "ast_hash": "3e52a5c0a85b3b67cf41f52d1ed96f61",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/AdministradorInicialRunner.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.5892234,
+    "ast_hash": "e269a64c8749097a7fe25baa2ab0488e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/JwtConfig.java": {
+    "mtime": 1796326139.5186403,
+    "seen": 1796326563.5892298,
+    "ast_hash": "bedd394b97dcaf597c861f247a1cbfb2",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/JwtProperties.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.589236,
+    "ast_hash": "e4f2cd1e4cdf7b9777e2b57bfdcdb0eb",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/OpenApiConfig.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.5892425,
+    "ast_hash": "fcb3c6dd73340decc86e682da65daaac",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/ProtecaoAutenticacaoProperties.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.5892487,
+    "ast_hash": "e4dee4651280db3d284e946e16de9ddf",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/RefreshTokenProperties.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.589255,
+    "ast_hash": "1e1617e09bff95a1cccec5ca977aaea6",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/config/SecurityConfig.java": {
+    "mtime": 1796326139.5196404,
+    "seen": 1796326563.5892615,
+    "ast_hash": "9e81909e4a509fa0738bb45f9a878556",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Cliente.java": {
+    "mtime": 1796326139.5336404,
+    "seen": 1796326563.5892746,
+    "ast_hash": "2e0be094efdb5982f994dcd269e96584",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Colaborador.java": {
+    "mtime": 1796326139.5316405,
+    "seen": 1796326563.5892813,
+    "ast_hash": "27baf1f1f8f3d8a8932a286594e3d2c1",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/ContaAcesso.java": {
+    "mtime": 1796326139.5306404,
+    "seen": 1796326563.5892878,
+    "ast_hash": "ba2bacb3c067f750512dc79d803c1aed",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/DocumentoFiscal.java": {
+    "mtime": 1796326139.5296404,
+    "seen": 1796326563.5892937,
+    "ast_hash": "12b8dd7b37560ae8a68b2aa00d50479d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/EventoSeguranca.java": {
+    "mtime": 1796326139.5336404,
+    "seen": 1796326563.5893002,
+    "ast_hash": "f273a8b72c8713af2a293b6fe861a746",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/FuncaoColaborador.java": {
+    "mtime": 1796326139.5336404,
+    "seen": 1796326563.5893133,
+    "ast_hash": "d4f3020780a20b991a5bf712700c861d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/ItemVenda.java": {
+    "mtime": 1796326139.5326405,
+    "seen": 1796326563.5893197,
+    "ast_hash": "6d32b0a020a5e7ba23b483a439bdd5bc",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/MotivoRevogacaoRefreshToken.java": {
+    "mtime": 1796326139.5306404,
+    "seen": 1796326563.5893261,
+    "ast_hash": "229deea03e0ac9158657a29f9be7feb2",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/PerfilAcesso.java": {
+    "mtime": 1796326139.5316405,
+    "seen": 1796326563.5893326,
+    "ast_hash": "59847a7cc94ad356e896ddc1a0c03989",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Pessoa.java": {
+    "mtime": 1796326139.5306404,
+    "seen": 1796326563.5893388,
+    "ast_hash": "e1454399fe25e3ea76537a3e19c1001d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/ProtecaoAutenticacao.java": {
+    "mtime": 1796326139.5326405,
+    "seen": 1796326563.589352,
+    "ast_hash": "7fb013be401bca4f41fe3bd89c96aa83",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/SessaoRefreshToken.java": {
+    "mtime": 1796326139.5326405,
+    "seen": 1796326563.5893586,
+    "ast_hash": "b3618a9cc41ae33c55b31b5c0c87849f",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/StatusContaAcesso.java": {
+    "mtime": 1796326139.5326405,
+    "seen": 1796326563.589372,
+    "ast_hash": "026dd31d686fe33bcf3dcaa8304f5f9e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/StatusVenda.java": {
+    "mtime": 1796326139.5306404,
+    "seen": 1796326563.5893784,
+    "ast_hash": "f65518f194eb69f773fd45e98a5ab6fa",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/TipoEventoSeguranca.java": {
+    "mtime": 1796326139.5306404,
+    "seen": 1796326563.5893848,
+    "ast_hash": "ed37e4609ca40f80f116bdbebab2bbc6",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/domain/Venda.java": {
+    "mtime": 1796326139.5326405,
+    "seen": 1796326563.589391,
+    "ast_hash": "270835bbcdbb9fbaa80387d5c413ede1",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/ClienteRepository.java": {
+    "mtime": 1796326139.5266404,
+    "seen": 1796326563.589407,
+    "ast_hash": "fb47361e62218daa61b6b04a0f198d54",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/ColaboradorRepository.java": {
+    "mtime": 1796326139.5296404,
+    "seen": 1796326563.5894136,
+    "ast_hash": "625b8a8d1239b8ace8b7d449a09f817b",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/ContaAcessoRepository.java": {
+    "mtime": 1796326139.5266404,
+    "seen": 1796326563.58942,
+    "ast_hash": "9009a9cd40df497b471347672c8f1e3c",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/EventoSegurancaRepository.java": {
+    "mtime": 1796326139.5286405,
+    "seen": 1796326563.5894265,
+    "ast_hash": "8c10ada82e841f6512bf9aa047e6a515",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/PessoaRepository.java": {
+    "mtime": 1796326139.5276403,
+    "seen": 1796326563.58944,
+    "ast_hash": "7fe723c1cefac1d32aba23e2a66d557d",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/ProtecaoAutenticacaoRepository.java": {
+    "mtime": 1796326139.5276403,
+    "seen": 1796326563.5894582,
+    "ast_hash": "7aff6ca2ff93d69cfa2ac19bb449b1ab",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/SessaoRefreshTokenRepository.java": {
+    "mtime": 1796326139.5276403,
+    "seen": 1796326563.5894616,
+    "ast_hash": "4e652aa40f3699719ed3ad755cdc999e",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/repository/VendaRepository.java": {
+    "mtime": 1796326139.5276403,
+    "seen": 1796326563.589464,
+    "ast_hash": "3be5dba80b77cfe8bec27c19f5b273b2",
+    "semantic_hash": ""
+  },
+  "src/main/java/com/maria/papelaria/security/ContaAcessoUserDetailsService.java": {
+    "mtime": 1796326139.5336404,
+    "seen": 1796326563.5894666,
+    "ast_hash": "72033616aeb88f67540d68bbc6c74626",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/CategoriaApiTest.java": {
+    "mtime": 1796326202.531024,
+    "seen": 1796326563.589472,
+    "ast_hash": "ba3b7736af29d823e78d5bd527c22b90",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/CicloTokenApiTest.java": {
+    "mtime": 1796326139.5586407,
+    "seen": 1796326563.5894747,
+    "ast_hash": "73b187210db6e06d0a5607ebe32b03df",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/ContaAcessoSecurityTest.java": {
+    "mtime": 1796326139.5586407,
+    "seen": 1796326563.5894768,
+    "ast_hash": "38201bfe441e899aa9a0374c77651b62",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/DocumentoFiscalApiTest.java": {
+    "mtime": 1796326139.5596406,
+    "seen": 1796326563.5894794,
+    "ast_hash": "2b3e8209881e50cd9e0f3cf7d2b3cc85",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/OpenApiDocumentationTest.java": {
+    "mtime": 1796326139.5566406,
+    "seen": 1796326563.589482,
+    "ast_hash": "c62302a39ef23e8fe7db433a9c22f32d",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/api/ProtecaoAutenticacaoApiTest.java": {
+    "mtime": 1796326139.5596406,
+    "seen": 1796326563.589487,
+    "ast_hash": "920f5152fb9ca1a9e46a9ee142b9c8ee",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/application/AdministradorInicialServiceTest.java": {
+    "mtime": 1796326139.5536406,
+    "seen": 1796326563.58949,
+    "ast_hash": "db810d48e12e0851b08ba3c955c517b5",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/application/CategoriaServiceUnitTest.java": {
+    "mtime": 1796326202.4360235,
+    "seen": 1796326563.5894926,
+    "ast_hash": "6517e1028a1ead11a03536e36f4857c3",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/application/ProdutoServiceUnitTest.java": {
+    "mtime": 1796326202.4580235,
+    "seen": 1796326563.5894978,
+    "ast_hash": "be789e38ef846c5a5c4eaf065389db50",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/application/VendaServiceTest.java": {
+    "mtime": 1796326314.5827167,
+    "seen": 1796326563.5895002,
+    "ast_hash": "f9e7942610f63f02719fe9dc5c1bb907",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/ContaAcessoTest.java": {
+    "mtime": 1796326139.5556407,
+    "seen": 1796326563.5895054,
+    "ast_hash": "39e7f2d84f46a36cf2c4a8b22309a748",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/DocumentoFiscalTest.java": {
+    "mtime": 1796326139.5546405,
+    "seen": 1796326563.589521,
+    "ast_hash": "d6ec200711db48541f8a66bb24ade577",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/PessoaTest.java": {
+    "mtime": 1796326139.5566406,
+    "seen": 1796326563.5895286,
+    "ast_hash": "f85fa0a0d44e2ea40146ecaef04ef949",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/ProtecaoAutenticacaoTest.java": {
+    "mtime": 1796326139.5546405,
+    "seen": 1796326563.5895333,
+    "ast_hash": "4631f72197f01558c6b30dd605a61a0e",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/SessaoRefreshTokenTest.java": {
+    "mtime": 1796326139.5566406,
+    "seen": 1796326563.589536,
+    "ast_hash": "f8486e712c3717422602d0890a7b11ac",
+    "semantic_hash": ""
+  },
+  "src/test/java/com/maria/papelaria/domain/VendaTest.java": {
+    "mtime": 1796326139.5566406,
+    "seen": 1796326563.5895383,
+    "ast_hash": "da8adaeee6f475035915006a61bef88f",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/004-unique-nome-categoria.yaml": {
+    "mtime": 1796326085.6763165,
+    "seen": 1796326563.5895593,
+    "ast_hash": "4c9bf23f9932041dfbc3b3a6e2b55fbf",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/005-pessoas-clientes-vendas.yaml": {
+    "mtime": 1796326085.6773164,
+    "seen": 1796326563.589562,
+    "ast_hash": "d73f63dca7baecadda9ae065fab05145",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/006-contas-acesso.yaml": {
+    "mtime": 1796326085.6783164,
+    "seen": 1796326563.5895643,
+    "ast_hash": "55ef15c903c7a5f1a8dc80c6b74684c4",
+    "semantic_hash": ""
+  },
+  "src/main/resources/db/changelog/changes/008-auditoria-protecao-autenticacao.yaml": {
+    "mtime": 1796326085.6773164,
+    "seen": 1796326563.589567,
+    "ast_hash": "981a4a442ac9228805bd929caed11344",
+    "semantic_hash": ""
+  }
+}

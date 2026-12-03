@@ -1,10 +1,10 @@
 package com.maria.papelaria.application;
 
-import com.maria.papelaria.domain.Categoria;
 import com.maria.papelaria.domain.Fornecedor;
+import com.maria.papelaria.domain.Categoria;
 import com.maria.papelaria.domain.Produto;
-import com.maria.papelaria.repository.CategoriaRepository;
 import com.maria.papelaria.repository.FornecedorRepository;
+import com.maria.papelaria.repository.CategoriaRepository;
 import com.maria.papelaria.repository.ProdutoRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -37,11 +37,11 @@ class ProdutoServiceTest {
     private ProdutoRepository produtoRepository;
 
     @Test
-    void deveCadastrarProdutoComCategoriaEFornecedor() {
-        Categoria categoria = categoriaRepository.save(new Categoria("Escolar de teste"));
+    void deveCadastrarProdutoComGrupoEFornecedor() {
+        Categoria categoria = categoriaRepository.save(new Categoria("Periféricos de teste"));
         Fornecedor fornecedor = fornecedorRepository.save(new Fornecedor(
-                "Tilibra de teste",
-                "11111111000191"));
+                "Fornecedor de teste",
+                "11222333000181"));
 
         Produto cadastrado = produtoService.cadastrar(
                 novoProduto("TESTE-SERVICE-001"),
@@ -55,7 +55,7 @@ class ProdutoServiceTest {
 
     @Test
     void deveImpedirCodigoDeBarrasDuplicado() {
-        Categoria categoria = categoriaRepository.save(new Categoria("Categoria duplicidade"));
+        Categoria categoria = categoriaRepository.save(new Categoria("Grupo duplicidade"));
         produtoService.cadastrar(novoProduto("TESTE-DUPLICADO"), categoria.getId(), null);
 
         assertThrows(
@@ -67,18 +67,18 @@ class ProdutoServiceTest {
     }
 
     @Test
-    void deveInformarCategoriaInexistenteSemSalvarProduto() {
-        Produto produto = novoProduto("TESTE-SEM-CATEGORIA");
+    void deveInformarGrupoInexistenteSemSalvarProduto() {
+        Produto produto = novoProduto("TESTE-SEM-GRUPO");
 
         assertThrows(
                 RecursoNaoEncontradoException.class,
                 () -> produtoService.cadastrar(produto, Long.MAX_VALUE, null));
-        assertEquals(false, produtoRepository.existsByCodigoBarras("TESTE-SEM-CATEGORIA"));
+        assertEquals(false, produtoRepository.existsByCodigoBarras("TESTE-SEM-GRUPO"));
     }
 
     @Test
     void deveAtualizarSaldoPorDirtyChecking() {
-        Categoria categoria = categoriaRepository.save(new Categoria("Categoria dirty checking"));
+        Categoria categoria = categoriaRepository.save(new Categoria("Grupo dirty checking"));
         Produto produto = produtoService.cadastrar(
                 novoProduto("TESTE-DIRTY-CHECKING"),
                 categoria.getId(),
@@ -93,9 +93,9 @@ class ProdutoServiceTest {
     private Produto novoProduto(String codigo) {
         return new Produto(
                 codigo,
-                "Caneta esferográfica azul",
+                "Produto de teste",
                 new BigDecimal("10.000"),
-                new BigDecimal("2.50"),
+                new BigDecimal("25.90"),
                 new BigDecimal("2.000"),
                 LocalDate.of(2026, 8, 27));
     }

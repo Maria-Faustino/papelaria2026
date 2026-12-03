@@ -7,10 +7,10 @@ import org.springframework.stereotype.Component;
 @Component
 public class CategoriaMapper {
 
-    public CategoriaResponse toResponse(Categoria categoria) {
+    public CategoriaResponse toResponse(Categoria grupo) {
         return new CategoriaResponse(
-                categoria.getId(),
-                categoria.getNome(),
-                categoria.getStatus());
+                grupo.getId(),
+                grupo.getNome(),
+                grupo.getStatus());
     }
 }

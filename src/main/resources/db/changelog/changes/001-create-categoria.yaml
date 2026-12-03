@@ -1,8 +1,8 @@
 databaseChangeLog:
   - changeSet:
       id: 001-01-create-categoria
-      author: maria-papelaria
-      comment: Cria a tabela que classifica os produtos da papelaria.
+      author: curso-spring-2026
+      comment: Cria a tabela que classifica os produtos.
       changes:
         - createTable:
             tableName: categoria
@@ -31,7 +31,7 @@ databaseChangeLog:
 
   - changeSet:
       id: 001-02-check-status-categoria
-      author: maria-papelaria
+      author: curso-spring-2026
       comment: Restringe o status aos valores definidos no enum Java.
       changes:
         - sql:

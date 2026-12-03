@@ -1,136 +1,77 @@
 # Papelaria
 
-API didática de controle de estoque de uma papelaria, desenvolvida conforme as aulas do curso [suporteos2026](https://github.com/jeffersonarpasserini/suporteos2026).
-
-O projeto de referência controla grupos e produtos genéricos. Este repositório aplica a mesma arquitetura ao tema próprio: categorias, produtos de papelaria e fornecedores.
+API didática de controle de estoque de uma papelaria, no padrão do curso [suporteos2026](https://github.com/jeffersonarpasserini/suporteos2026), com paridade das aulas **08–17** (CRUD/paginação, OpenAPI, pessoas/vendas, concorrência, JWT, autorização, JaCoCo, refresh e auditoria).
 
 ## Domínio
 
-- Categoria: classificação dos itens (Escolar, Escritório, Arte, Embalagem).
-- Produto: item identificado por código de barras, com saldo e valor unitário.
-- Fornecedor: fabricante ou distribuidor opcional, identificado por CNPJ.
+- Categoria ← `GrupoProduto` do projeto de referência
+- Produto, Fornecedor, Pessoa, Cliente, Colaborador, Venda
+- Conta de acesso, JWT, refresh token e auditoria de segurança
 
 Consulte o [tema do projeto](docs/tema-do-projeto.md).
 
-## Requisitos
+## Correspondência
 
-- Java 21
-- Git
-- Maven Wrapper (já versionado)
-- PostgreSQL (instalado localmente ou via Docker)
-- pgAdmin para criar o usuário e os bancos
+| Referência | Papelaria |
+|---|---|
+| `GrupoProduto` | `Categoria` |
+| `Produto` | `Produto` |
+| `Fornecedor` | `Fornecedor` |
 
-## Correspondência com as aulas
+## Executando no IntelliJ
 
-| Aula | Tema | O que este projeto implementa |
-|---|---|---|
-| 00–01 | GitHub e ambiente | Estrutura Maven, `.gitignore` e configuração local |
-| 02 | Projeto e tema | Spring Boot, `/api/health` e domínio documentado |
-| 03 | Modelagem com Java puro | Entidades com validação e comportamento, sem setters anêmicos |
-| 04 | JPA, PostgreSQL, profiles e Liquibase | Profiles `dev`, `test` e `prod`; Hibernate apenas valida |
-| 05 | Repositories, serviços e transações | Casos de uso transacionais e rollback |
-| 06 | Evolução do modelo | Fornecedor, estoque mínimo e changelog revisado |
-| 07 | API REST, DTOs e testes | Controllers, validação e respostas de erro padronizadas |
-
-## O que fazer no pgAdmin
-
-O código **não cria** o usuário nem os bancos. Antes de rodar, abra o Query Tool no banco `postgres` e execute:
-
-```sql
-CREATE ROLE papelaria_app
-    WITH LOGIN
-    PASSWORD 'postdba';
-
-CREATE DATABASE papelaria_dev
-    WITH OWNER papelaria_app;
-
-CREATE DATABASE papelaria_test
-    WITH OWNER papelaria_app;
-```
-
-A senha precisa ser a mesma do arquivo `.env` (`postdba`). O passo a passo completo, com conferência e erros comuns, está em [docs/pgadmin.md](docs/pgadmin.md).
-
-## Collection Postman
-
-Importe no Postman:
-
-1. `postman/Papelaria.postman_collection.json`
-2. `postman/Papelaria.postman_environment.json` (selecione o environment **Papelaria Local**)
-
-Ordem sugerida: Health → Cadastrar Categoria → Cadastrar Fornecedor → Cadastrar Produto → listagens.
-
-Os POSTs gravam automaticamente os IDs nas variáveis da collection.
-
-## Executando o projeto
-
-Na primeira execução, copie `.env.example` para `.env` se o arquivo ainda não existir, preencha `DB_DEV_PASSWORD` e `DB_TEST_PASSWORD` e mantenha esse arquivo fora do Git.
-
-Se preferir Docker em vez do PostgreSQL instalado na máquina:
+1. JDK **21** no Project SDK.
+2. Abra `/home/pedro/Desktop/Estudos/papelaria2026` (Maven).
+3. Garanta o `.env` na raiz (já preparado neste notebook; senhas só no `.env`, não versionado).
+4. Postgres Docker (porta **5433**, para não conflitar com o cybhorrisk na 5432):
 
 ```bash
 docker compose up -d
 ```
 
-No Linux ou macOS:
+5. Run → **Papelaria (dev)** → ▶  
+   Active profiles = `dev`, main class `PapelariaApplication`.
 
-```bash
-cp .env.example .env
-./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
-```
+### Conferir
 
-Com a aplicação iniciada, acesse [http://localhost:8080/api/health](http://localhost:8080/api/health). A resposta esperada é `OK`.
+- Health: http://localhost:8080/api/health → `OK`  
+  (pare o cybhorrisk se a 8080 estiver ocupada)
+- Swagger: http://localhost:8080/swagger-ui.html
+- Login admin (já provisionado): use `INITIAL_ADMIN_LOGIN` / `INITIAL_ADMIN_PASSWORD` do `.env`
 
-## Modelo de domínio atual
+## pgAdmin
 
-```text
-Categoria  1 ─────── N Produto
-Fornecedor 0..1 ─── N Produto
-```
+Servidor **Papelaria 2026 (Docker)** → `localhost:5433`, user `papelaria_app`, maintenance DB `papelaria_dev`.  
+Senha = `DB_DEV_PASSWORD` do `.env`. Reinicie o pgAdmin se o servidor não aparecer.
 
-O fornecedor de um produto é opcional. As classes estão no pacote `com.maria.papelaria.domain`, são mapeadas com JPA e preservam as regras de negócio. O Liquibase cria e versiona o esquema; o Hibernate apenas o valida. Os profiles `dev`, `test` e `prod` usam PostgreSQL, sem H2.
+Bancos: `papelaria_dev`, `papelaria_test`, `papelaria_diff`, `papelaria_reference`.
 
-## API atual
+## API (visão geral)
 
-Após iniciar a aplicação, estão disponíveis os cadastros, consultas por ID e listagens de:
+- `/api/categorias`, `/api/produtos`, `/api/fornecedores`
+- `/api/pessoas`, `/api/clientes`, `/api/colaboradores`, `/api/vendas`
+- `/api/autenticacao`, `/api/contas-acesso`, `/api/auditoria-seguranca`
 
-- `http://localhost:8080/api/categorias`
-- `http://localhost:8080/api/fornecedores`
-- `http://localhost:8080/api/produtos`
+Rotas de negócio exigem `Authorization: Bearer <token>` (exceto health, OpenAPI e login/refresh/logout).
 
-Os contratos usam DTOs, validação de entrada e respostas de erro padronizadas.
-
-### Exemplo de cadastro
-
-```bash
-curl -X POST http://localhost:8080/api/categorias \
-  -H "Content-Type: application/json" \
-  -d '{"nome":"Escolar"}'
-
-curl -X POST http://localhost:8080/api/fornecedores \
-  -H "Content-Type: application/json" \
-  -d '{"razaoSocial":"Tilibra Papelaria Ltda","cnpj":"12345678000190"}'
-
-curl -X POST http://localhost:8080/api/produtos \
-  -H "Content-Type: application/json" \
-  -d '{
-    "codigoBarras":"7890000000001",
-    "descricao":"Caderno universitário 10 matérias",
-    "saldoEstoque":20,
-    "valorUnitario":18.90,
-    "estoqueMinimo":5,
-    "categoriaId":1,
-    "fornecedorId":1
-  }'
-```
-
-## Executando os testes
-
-Os testes de persistência acessam `papelaria_test` e leem `DB_TEST_PASSWORD` do `.env` local. Os testes unitários de domínio não dependem de uma porta HTTP aberta.
+## Testes
 
 ```bash
 ./mvnw test
+./mvnw clean verify
 ```
 
-## Referência do curso
+## Marcos (tags)
 
-Material original das aulas: [jeffersonarpasserini/suporteos2026](https://github.com/jeffersonarpasserini/suporteos2026).
+```text
+aula-08-crud-paginacao
+aula-09-openapi
+aula-10-vendas
+aula-11-concorrencia
+aula-12-autenticacao-http-basic
+aula-13-jwt
+aula-14-autorizacao
+aula-15-testes-cobertura
+aula-16-refresh-token
+aula-17-auditoria-seguranca
+```

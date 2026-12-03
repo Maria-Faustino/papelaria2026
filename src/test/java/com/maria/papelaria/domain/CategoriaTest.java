@@ -13,7 +13,7 @@ class CategoriaTest {
 
     @Test
     void deveAdicionarProdutoEManejarOsDoisLadosDaAssociacao() {
-        Categoria categoria = new Categoria("Escolar");
+        Categoria categoria = new Categoria("Papelaria");
         Produto produto = novoProduto("7890000000001");
 
         categoria.adicionarProduto(produto);
@@ -25,40 +25,40 @@ class CategoriaTest {
 
     @Test
     void naoDeveAdicionarProdutoNulo() {
-        Categoria categoria = new Categoria("Escolar");
+        Categoria categoria = new Categoria("Papelaria");
 
         assertThrows(NullPointerException.class, () -> categoria.adicionarProduto(null));
     }
 
     @Test
     void naoDeveAdicionarDoisProdutosComOMesmoCodigo() {
-        Categoria categoria = new Categoria("Escolar");
+        Categoria categoria = new Categoria("Papelaria");
         categoria.adicionarProduto(novoProduto("7890000000001"));
 
         IllegalArgumentException excecao = assertThrows(
                 IllegalArgumentException.class,
                 () -> categoria.adicionarProduto(novoProduto("7890000000001")));
 
-        assertEquals("Código de barras já utilizado na categoria", excecao.getMessage());
+        assertEquals("Código de barras já utilizado no grupo", excecao.getMessage());
     }
 
     @Test
-    void naoDevePermitirQueProdutoPertençaADuasCategorias() {
-        Categoria escolar = new Categoria("Escolar");
-        Categoria escritorio = new Categoria("Escritório");
+    void naoDevePermitirQueProdutoPertençaADoisGrupos() {
+        Categoria papelaria = new Categoria("Papelaria");
+        Categoria materialEscolar = new Categoria("Material escolar");
         Produto produto = novoProduto("7890000000001");
-        escolar.adicionarProduto(produto);
+        papelaria.adicionarProduto(produto);
 
         IllegalStateException excecao = assertThrows(
                 IllegalStateException.class,
-                () -> escritorio.adicionarProduto(produto));
+                () -> materialEscolar.adicionarProduto(produto));
 
         assertEquals("Produto já pertence a outra categoria", excecao.getMessage());
     }
 
     @Test
     void naoDeveExporUmaListaInternaModificavel() {
-        Categoria categoria = new Categoria("Escolar");
+        Categoria categoria = new Categoria("Papelaria");
         Produto produto = novoProduto("7890000000001");
         categoria.adicionarProduto(produto);
 
@@ -67,12 +67,21 @@ class CategoriaTest {
                 () -> categoria.getProdutos().add(novoProduto("7890000000002")));
     }
 
+    @Test
+    void deveAlterarNomeRemovendoEspacosExternos() {
+        Categoria categoria = new Categoria("Papelaria");
+
+        categoria.alterarNome("  Material escolar  ");
+
+        assertEquals("Material escolar", categoria.getNome());
+    }
+
     private Produto novoProduto(String codigoBarras) {
         return new Produto(
                 codigoBarras,
-                "Caderno universitário 10 matérias",
+                "Caderno",
                 new BigDecimal("3.000"),
-                new BigDecimal("18.90"),
+                new BigDecimal("12.90"),
                 LocalDate.of(2026, 8, 20));
     }
 }
